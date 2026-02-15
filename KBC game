@@ -1,0 +1,34 @@
+n=input("Enter your name:")
+print("welcome to KBC",n)
+print("To aapka pahla question❓ h computer screen pe")
+question=["Q1.agar wifi chala jaye to sabse pahle insaan ky karta h:"," Q2. Exam hall me sabse zyada kiski yaad aati hai?:","""Q3. Jab teacher bole “Ye question bahut easy hai” to iska matlab kya hota hai?"""]
+a=1000
+b=3000
+c=50000
+print(question[0])
+print("A.Router ko pyaar se dekhta hai")
+print("B.10 baar on-off karta hai")
+print("C.Bhagwan ko yaad karta hai")
+answer1=input("Enter option A/B/C:")
+if answer1.lower()=="b":
+    print("congratulation🎉.you have won",a,"inr\n")
+else:
+    print("galat jabab ❌ better luck next time\n")    
+print(question[1])
+print("A.maa")
+print("B.papa")
+print("C.Bhagwan")
+answer2=input("Enter option A/B/C:" )
+if answer2.lower()=="c":
+    print("congratulatio🎉.you have won ",b,"inr\n") 
+else:
+    print("galat jabab ❌ better luck next time\n") 
+print(question[2])  
+print("A.Sabko aayega")  
+print("B.Sirf topper ko aayega")
+print("C.Teacher khud bhool gaye")
+answer3=input("Enter option A/B/C:")
+if  answer3.lower()=="b":
+    print("congratulation🎉.you won",c,"inr\n") 
+else:
+    print("galat jabab ❌ better luck next time\n")        
